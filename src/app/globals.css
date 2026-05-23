@@ -1,0 +1,103 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --void: #04040a;
+  --gold: #f5cb5c;
+  --flux: #33cfe8;
+  --plasm: #ff5d9e;
+  --iris: #9b7cff;
+  --ink: #f6f4fb;
+}
+
+html {
+  scroll-behavior: smooth;
+  background: var(--void);
+  color: var(--ink);
+}
+
+body {
+  background-color: #04040a;
+  background-image:
+    radial-gradient(ellipse 1100px 600px at 8% -10%, rgba(51, 207, 232, 0.13), transparent 60%),
+    radial-gradient(ellipse 1000px 560px at 92% 0%, rgba(255, 93, 158, 0.12), transparent 62%),
+    radial-gradient(ellipse 1200px 700px at 50% 116%, rgba(245, 203, 92, 0.10), transparent 60%),
+    radial-gradient(ellipse 760px 760px at 50% 46%, rgba(155, 124, 255, 0.05), transparent 62%);
+  font-family: "Spectral", ui-serif, Georgia, serif;
+  letter-spacing: 0.004em;
+}
+
+::selection { background: rgba(245, 203, 92, 0.4); color: #04040a; }
+
+.display { font-family: "Sora", ui-sans-serif, system-ui, sans-serif; font-weight: 700; letter-spacing: -0.018em; }
+.zh { font-family: "Noto Serif SC", serif; }
+.zhsans { font-family: "Noto Sans SC", sans-serif; }
+.label-mono {
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  letter-spacing: 0.24em; text-transform: uppercase; font-size: 0.64rem; color: var(--gold);
+}
+
+/* the convergence gradient — pole → pole → gold synthesis */
+.spark-text {
+  background: linear-gradient(100deg, #7fe6f5 0%, #9b7cff 30%, #f5cb5c 58%, #ff93c2 100%);
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+.gold-text {
+  color: #ffe09a;
+  text-shadow: 0 0 28px rgba(245, 203, 92, 0.55), 0 0 80px rgba(245, 203, 92, 0.22);
+}
+.flux-text { color: #7fe6f5; }
+.plasm-text { color: #ff93c2; }
+
+/* frosted cosmic panel */
+.panel {
+  background: linear-gradient(160deg, rgba(28, 28, 60, 0.5), rgba(7, 7, 16, 0.92));
+  border: 1px solid rgba(245, 203, 92, 0.10);
+  backdrop-filter: blur(9px);
+  transition: border-color 0.3s ease, box-shadow 0.3s ease, transform 0.3s ease;
+}
+.panel:hover { border-color: rgba(245, 203, 92, 0.4); box-shadow: 0 0 44px -18px rgba(245,203,92,0.7); }
+
+/* pole-tinted panels */
+.panel-flux { border-color: rgba(51,207,232,0.18); }
+.panel-flux:hover { border-color: rgba(51,207,232,0.5); box-shadow: 0 0 44px -18px rgba(51,207,232,0.6); }
+.panel-plasm { border-color: rgba(255,93,158,0.18); }
+.panel-plasm:hover { border-color: rgba(255,93,158,0.5); box-shadow: 0 0 44px -18px rgba(255,93,158,0.6); }
+
+.rule-gold {
+  background: linear-gradient(90deg, transparent, rgba(51,207,232,0.5) 14%, rgba(155,124,255,0.45) 40%, rgba(245,203,92,0.7) 58%, rgba(255,93,158,0.45) 86%, transparent);
+}
+
+/* drifting cosmic mote */
+@keyframes drift {
+  0% { transform: translateY(0) scale(0.9); opacity: 0; }
+  18% { opacity: 0.85; }
+  100% { transform: translateY(-260px) scale(1.25); opacity: 0; }
+}
+.drift { animation: drift linear infinite; }
+
+/* flowing dashed link */
+@keyframes flow { to { stroke-dashoffset: -48; } }
+.flow { stroke-dasharray: 5 8; animation: flow 1.7s linear infinite; }
+
+/* pulse — synapse / quantum probability */
+@keyframes synapse { 0%,100% { opacity: 0.4; } 50% { opacity: 1; } }
+.pulse { animation: synapse 2.4s ease-in-out infinite; }
+
+/* slow orbital spin */
+@keyframes spin360 { to { transform: rotate(360deg); } }
+.spin-slow { animation: spin360 30s linear infinite; transform-origin: center; }
+.spin-rev { animation: spin360 44s linear infinite reverse; transform-origin: center; }
+
+@keyframes riseIn { from { opacity: 0; transform: translateY(22px); } to { opacity: 1; transform: translateY(0); } }
+.rise-in { animation: riseIn 0.9s cubic-bezier(0.2,0.7,0.2,1) both; }
+.lang-fade { animation: riseIn 0.45s ease both; }
+
+/* breathing glow for the convergence core */
+@keyframes breathe { 0%,100% { opacity: 0.55; transform: scale(1); } 50% { opacity: 1; transform: scale(1.06); } }
+.breathe { animation: breathe 4.5s ease-in-out infinite; }
+
+::-webkit-scrollbar { width: 10px; background: #04040a; }
+::-webkit-scrollbar-thumb { background: linear-gradient(180deg, #1c1c3c, #272750); border-radius: 5px; }
+::-webkit-scrollbar-thumb:hover { background: linear-gradient(180deg, #272750, #c79325); }
