@@ -258,6 +258,37 @@ function Body() {
         </div>
       </section>
 
+      {/* SOVEREIGN INFRASTRUCTURE FUNNEL */}
+      <section className="px-6 pb-16 md:px-12">
+        <div className="mx-auto max-w-5xl rounded-xl border border-gold-400/20 bg-void-900/70 p-6 md:p-8">
+          <div className="font-mono text-[0.62rem] uppercase tracking-[0.28em] text-gold-400 mb-2">
+            {lang === "zh" ? "独立建设者主权基础设施" : "SOVEREIGN INFRASTRUCTURE"}
+          </div>
+          <h2 className="text-2xl md:text-3xl font-semibold text-ink-100 mb-3">
+            {lang === "zh" ? "别再让 12% 平台抽成吞噬你的现金流" : "Stop Losing $400+/mo on 12% Platform Fees"}
+          </h2>
+          <p className="text-sm text-ink-300 leading-relaxed mb-5">
+            {lang === "zh"
+              ? "经过 29 天 180 轮实测 79 款在线工具，所以我们将 79 个 MCP/x402 接口、77 套自托管源码包（$59 对比 $1,663）与 18 万字《现实主权》数字版（¥99 / $29）直接打包交付，利润 100% 归你。"
+              : "After 29 days testing 79 live tools across 180 runs, we open-sourced all 79 MCP/x402 APIs and bundled 77 self-hosted kits ($59 vs $1,663) plus the 180k-word Reality Sovereignty Digital OS ($29), so 100% margin stays yours."}
+          </p>
+          <div className="grid sm:grid-cols-2 gap-4 mb-4">
+            <a href="https://psyverse.fun/pay?src=great-convergence" target="_blank" rel="noopener noreferrer" className="block rounded-lg border border-gold-400/20 bg-void-950/80 p-4 hover:border-gold-400/60 transition-colors">
+              <div className="font-mono text-[0.6rem] uppercase tracking-wider text-gold-400">{lang === "zh" ? "旗舰著作 · ¥99 / $29" : "FLAGSHIP TREATISE · $29 / ¥99"}</div>
+              <div className="text-base font-medium text-ink-100 mt-1">{lang === "zh" ? "《现实主权》五卷本数字自贩机 →" : "Reality Sovereignty Digital Edition →"}</div>
+            </a>
+            <a href="https://sovereign-ai.psyverse.fun/?src=great-convergence" target="_blank" rel="noopener noreferrer" className="block rounded-lg border border-flux-500/25 bg-void-950/80 p-4 hover:border-flux-500/60 transition-colors">
+              <div className="font-mono text-[0.6rem] uppercase tracking-wider text-flux-400">{lang === "zh" ? "生产源码合辑 · $59 对比 $1,663" : "PRODUCTION BUNDLE · $59 VS $1,663"}</div>
+              <div className="text-base font-medium text-ink-100 mt-1">{lang === "zh" ? "Sovereign AI Hub（79 工具 · 77 源码包）→" : "Sovereign AI Hub (79 Tools · 77 Kits) →"}</div>
+            </a>
+          </div>
+          <div className="flex flex-wrap gap-5 font-mono text-xs text-ink-400">
+            <a href="https://ai-for-money.psyverse.fun/?src=great-convergence" target="_blank" rel="noopener noreferrer" className="hover:text-gold-300">{lang === "zh" ? "AI 搞钱实战配方库 ↗" : "AI for Money Playbooks ↗"}</a>
+            <a href="https://psyverse.fun/payment?src=great-convergence" target="_blank" rel="noopener noreferrer" className="hover:text-gold-300">{lang === "zh" ? "官方收款通道（微信 · 支付宝 · USDC · PayPal）↗" : "Official Settlement (WeChat · Alipay · USDC · PayPal) ↗"}</a>
+          </div>
+        </div>
+      </section>
+
       <footer className="border-t border-ink-100/10 bg-void-950 px-6 py-16 md:px-12">
         <div className="mx-auto grid max-w-7xl grid-cols-1 gap-12 md:grid-cols-3">
           <div>
